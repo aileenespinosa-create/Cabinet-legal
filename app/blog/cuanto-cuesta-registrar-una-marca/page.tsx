@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Cuánto cuesta registrar una marca en República Dominicana",
   description:
-    "Cuánto cuesta registrar una marca en República Dominicana: el costo depende del tipo de marca, el número de clases y la estructura de su solicitud ante ONAPI.",
+    "Qué define el costo de registrar una marca ante ONAPI: tipo de marca, número de clases y estructura de la solicitud. Evalúe su caso antes de presentarla.",
   alternates: {
     canonical:
       "https://cabinetlegal.com.do/blog/cuanto-cuesta-registrar-una-marca",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Cuánto cuesta registrar una marca en República Dominicana | Cabinet Legal",
     description:
-      "Cuánto cuesta registrar una marca en República Dominicana: el costo depende del tipo de marca, el número de clases y la estructura de su solicitud ante ONAPI.",
+      "Qué define el costo de registrar una marca ante ONAPI: tipo de marca, número de clases y estructura de la solicitud. Evalúe su caso antes de presentarla.",
     url: "https://cabinetlegal.com.do/blog/cuanto-cuesta-registrar-una-marca",
     siteName: "Cabinet Legal",
     images: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Cuánto cuesta registrar una marca en República Dominicana | Cabinet Legal",
     description:
-      "Cuánto cuesta registrar una marca en República Dominicana: el costo depende del tipo de marca, el número de clases y la estructura de su solicitud ante ONAPI.",
+      "Qué define el costo de registrar una marca ante ONAPI: tipo de marca, número de clases y estructura de la solicitud. Evalúe su caso antes de presentarla.",
     images: ["https://cabinetlegal.com.do/blog-legal.jpg"],
   },
 };
