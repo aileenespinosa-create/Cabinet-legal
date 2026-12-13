@@ -4,9 +4,9 @@ import SiteHeader from "@/components/SiteHeader";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cómo registrar una marca en República Dominicana (2026)",
+  title: "Registro de marca en República Dominicana: paso a paso (2026)",
   description:
-    "Cómo registrar una marca en República Dominicana ante ONAPI: requisitos, proceso paso a paso, errores comunes y recomendaciones para proteger su negocio.",
+    "Requisitos, proceso ante ONAPI, plazos y los errores que provocan rechazos. Guía práctica de los abogados de Cabinet Legal para proteger su marca.",
   alternates: {
     canonical: "https://cabinetlegal.com.do/blog/como-registrar-una-marca-republica-dominicana",
     languages: {
@@ -17,9 +17,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Cómo registrar una marca en República Dominicana (2026) | Cabinet Legal",
+    title: "Registro de marca en República Dominicana: paso a paso (2026) | Cabinet Legal",
     description:
-      "Cómo registrar una marca en República Dominicana ante ONAPI: requisitos, proceso paso a paso, errores comunes y recomendaciones para proteger su negocio.",
+      "Requisitos, proceso ante ONAPI, plazos y los errores que provocan rechazos. Guía práctica de los abogados de Cabinet Legal para proteger su marca.",
     url: "https://cabinetlegal.com.do/blog/como-registrar-una-marca-republica-dominicana",
     siteName: "Cabinet Legal",
     images: [
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cómo registrar una marca en República Dominicana (2026) | Cabinet Legal",
+    title: "Registro de marca en República Dominicana: paso a paso (2026) | Cabinet Legal",
     description:
-      "Cómo registrar una marca en República Dominicana ante ONAPI: requisitos, proceso paso a paso, errores comunes y recomendaciones para proteger su negocio.",
+      "Requisitos, proceso ante ONAPI, plazos y los errores que provocan rechazos. Guía práctica de los abogados de Cabinet Legal para proteger su marca.",
     images: ["https://cabinetlegal.com.do/blog-legal.jpg"],
   },
 };
