@@ -68,10 +68,20 @@ const legalServiceSchema = {
     addressRegion: "Distrito Nacional",
     addressCountry: "DO",
   },
-  areaServed: {
-    "@type": "Country",
-    name: "Dominican Republic",
-  },
+  hasMap:
+    "https://www.google.com/maps/search/?api=1&query=Cabinet+Legal+Torre+Empresarial+Reyna+II+Santo+Domingo",
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "08:30",
+      closes: "18:00",
+    },
+  ],
+  areaServed: [
+    { "@type": "City", name: "Santo Domingo" },
+    { "@type": "Country", name: "Dominican Republic" },
+  ],
   priceRange: "$$",
   knowsLanguage: ["es", "en", "fr"],
   sameAs: [

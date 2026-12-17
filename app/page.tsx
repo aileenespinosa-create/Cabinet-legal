@@ -6,9 +6,9 @@ import GuideBanner from "@/components/GuideBanner";
 import ServicesAccordion from "@/components/ServicesAccordion";
 
 export const metadata: Metadata = {
-  title: { absolute: "Abogados en República Dominicana: Litigios e Inversión | Cabinet Legal" },
+  title: { absolute: "Firma de Abogados en Santo Domingo: Litigios e Inversión | Cabinet Legal" },
   description:
-    "Firma de abogados en Santo Domingo desde 2009: litigios y resolución de conflictos, inversión extranjera, derecho corporativo y tributario, sucesiones y marcas. Atención directa de socios.",
+    "Oficina de abogados en Santo Domingo (La Esperilla) desde 2009: litigios y resolución de conflictos, inversión extranjera, derecho corporativo y tributario, sucesiones y marcas. Atención directa de socios.",
   alternates: {
     canonical: "https://cabinetlegal.com.do",
     languages: {
@@ -30,7 +30,7 @@ export default function HomePage() {
         <div className="mx-auto grid w-full max-w-[1200px] items-center gap-10 px-6 lg:grid-cols-2 lg:gap-14 lg:px-8">
           <div>
             <div className="mb-4 text-[11px] uppercase tracking-[0.24em] text-[#c8a46a]">
-              Abogados en República Dominicana
+              Oficina de abogados en Santo Domingo, República Dominicana
             </div>
 
             <h1 className="max-w-3xl text-[26px] font-light leading-[1.12] tracking-tight text-[#0f2740] sm:text-[34px] md:text-[44px] lg:text-[52px]">
@@ -432,6 +432,59 @@ export default function HomePage() {
             >
               Ver todas las publicaciones
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* OFICINA */}
+      <section className="pb-14 md:pb-24">
+        <div className="mx-auto w-full max-w-[1200px] px-6 lg:px-8">
+          <div className="card-legal grid gap-8 p-6 md:grid-cols-2 md:p-12">
+            <div>
+              <div className="mb-4 text-[11px] uppercase tracking-[0.24em] text-[#c8a46a]">
+                Nuestra oficina
+              </div>
+              <h2 className="text-3xl font-light tracking-tight text-[#0f2740] md:text-4xl">
+                Oficina de abogados en Santo Domingo
+              </h2>
+              <p className="mt-5 leading-8 text-[#5f6b76]">
+                Le recibimos con cita previa en nuestra oficina de La
+                Esperilla, en el Distrito Nacional. Si reside en el exterior,
+                le atendemos por videollamada y, en la mayoría de los
+                trámites, actuamos por poder.
+              </p>
+            </div>
+            <dl className="grid gap-5 text-[15px] leading-7 text-[#5f6b76]">
+              <div>
+                <dt className="font-semibold text-[#0f2740]">Dirección</dt>
+                <dd>
+                  Av. Pedro Henríquez Ureña No. 138, Torre Empresarial Reyna
+                  II, Suite 203, La Esperilla, Santo Domingo
+                </dd>
+              </div>
+              <div>
+                <dt className="font-semibold text-[#0f2740]">Horario</dt>
+                <dd>Lunes a viernes, de 8:30 a. m. a 6:00 p. m.</dd>
+              </div>
+              <div>
+                <dt className="font-semibold text-[#0f2740]">Teléfono</dt>
+                <dd>
+                  <a href="tel:+18092217768" className="hover:text-[#0f2740]">
+                    809-221-7768
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Cabinet+Legal+Torre+Empresarial+Reyna+II+Santo+Domingo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary-legal"
+                >
+                  Ver en Google Maps
+                </a>
+              </div>
+            </dl>
           </div>
         </div>
       </section>
