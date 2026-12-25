@@ -30,7 +30,7 @@ export default function HomePageFR() {
         <div className="mx-auto grid w-full max-w-[1200px] items-center gap-10 px-6 lg:grid-cols-2 lg:gap-14 lg:px-8">
           <div>
             <div className="mb-4 text-[11px] uppercase tracking-[0.24em] text-[#c8a46a]">
-              Avocats en République dominicaine
+              Cabinet d&apos;avocats à Saint-Domingue, République dominicaine
             </div>
 
             <h1 className="max-w-3xl text-[26px] font-light leading-[1.12] tracking-tight text-[#0f2740] sm:text-[34px] md:text-[44px] lg:text-[52px]">
@@ -351,6 +351,53 @@ export default function HomePageFR() {
                 chaque dossier juridique.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* OFFICE */}
+      <section className="pb-14 md:pb-24">
+        <div className="mx-auto w-full max-w-[1200px] px-6 lg:px-8">
+          <div className="card-legal grid gap-8 p-6 md:grid-cols-2 md:p-12">
+            <div>
+              <div className="mb-4 text-[11px] uppercase tracking-[0.24em] text-[#c8a46a]">
+                Nos bureaux
+              </div>
+              <h2 className="text-3xl font-light tracking-tight text-[#0f2740] md:text-4xl">
+                Cabinet d&apos;avocats à Saint-Domingue
+              </h2>
+              <p className="mt-5 leading-8 text-[#5f6b76]">
+                Nous vous recevons sur rendez-vous dans nos bureaux de La Esperilla, à Saint-Domingue. Si vous résidez à l&apos;étranger, nous vous recevons par visioconférence et, pour la plupart des démarches, nous agissons par procuration sans que vous ayez à voyager.
+              </p>
+            </div>
+            <dl className="grid gap-5 text-[15px] leading-7 text-[#5f6b76]">
+              <div>
+                <dt className="font-semibold text-[#0f2740]">Adresse</dt>
+                <dd>Av. Pedro Henríquez Ureña n° 138, Torre Empresarial Reyna II, Suite 203, La Esperilla, Saint-Domingue, République dominicaine</dd>
+              </div>
+              <div>
+                <dt className="font-semibold text-[#0f2740]">Horaires</dt>
+                <dd>Du lundi au vendredi, de 8 h 30 à 18 h (heure de Saint-Domingue)</dd>
+              </div>
+              <div>
+                <dt className="font-semibold text-[#0f2740]">Téléphone</dt>
+                <dd>
+                  <a href="tel:+18092217768" className="hover:text-[#0f2740]">
+                    +1 809-221-7768
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Cabinet+Legal+Torre+Empresarial+Reyna+II+Santo+Domingo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary-legal"
+                >
+                  Voir sur Google Maps
+                </a>
+              </div>
+            </dl>
           </div>
         </div>
       </section>
